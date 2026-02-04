@@ -1,0 +1,2 @@
+2026-02-03 20:01:20,545 - bot.orders - ERROR - Order Failed: APIError(code=-2014): API-key format invalid.
+2026-02-03 20:08:31,606 - bot.orders - ERROR - Order Failed: APIError(code=-2014): API-key format invalid.
